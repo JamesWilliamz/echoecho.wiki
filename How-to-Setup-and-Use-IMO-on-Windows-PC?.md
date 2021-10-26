@@ -12,7 +12,7 @@ No credit card is required for registration! Now you can call your friends (and 
 
 ## Is it free?
 
-Yes, absolutely! You can make unlimited calls to anyone in the world who is using IMO without having to pay a single cent. The provider of this service only makes money through ads and premium services which don't affect how well the calling feature works or its quality. Get more information about IMO and its details through our blog site.
+Yes, absolutely! You can make unlimited calls to anyone in the world who is using IMO without having to pay a single cent. The provider of this service only makes money through ads and premium services which don't affect how well the calling feature works or its quality. [Get more information](https://www.echoecho.me/) about IMO and its details through our blog site.
 
 ## How to Setup and Use Imo on Windows Pc?
 
